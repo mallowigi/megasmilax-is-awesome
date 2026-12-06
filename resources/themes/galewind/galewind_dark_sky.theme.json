@@ -1,0 +1,281 @@
+{
+  "name": "Galewind Dark Sky",
+  "dark": true,
+  "parentTheme": "Islands Dark",
+  "author": "blai30 (ported by Mallowigi)",
+  "editorScheme": "/themes/galewind/Galewind Dark Sky.xml",
+  "nameKey": "galewind_dark_sky.theme.name",
+  "colors": {
+    "sky50": "#F0F9FF",
+    "sky100": "#E0F2FE",
+    "sky200": "#BAE6FD",
+    "sky300": "#7DD3FC",
+    "sky400": "#38BDF8",
+    "sky500": "#0EA5E9",
+    "sky600": "#0284C7",
+    "sky700": "#0369A1",
+    "sky800": "#075985",
+    "sky900": "#0C4A6E",
+    "sky950": "#082F49",
+    "zinc50": "#FAFAFA",
+    "zinc100": "#F4F4F5",
+    "zinc200": "#E4E4E7",
+    "zinc300": "#D4D4D8",
+    "zinc400": "#A1A1AA",
+    "zinc500": "#71717A",
+    "zinc600": "#52525B",
+    "zinc700": "#3F3F46",
+    "zinc800": "#27272A",
+    "zinc850": "#202023",
+    "zinc900": "#18181B",
+    "zinc950": "#09090B"
+  },
+  "ui": {
+    "window": "zinc900",
+    "*": {
+      "rowHeight": 24,
+      "rowHeight.compact": 22,
+      "background": "zinc900",
+      "foreground": "zinc100",
+      "borderColor": "zinc800",
+      "disabledBorderColor": "zinc600",
+      "caretForeground": "sky200",
+      "separatorColor": "zinc700",
+      "underlineColor": "sky500",
+      "inactiveBackground": "zinc900",
+      "inactiveForeground": "zinc400",
+      "inactiveUnderlineColor": "zinc600",
+      "selectionBackground": "sky800",
+      "selectionInactiveBackground": "zinc800",
+      "selectionForeground": "sky50",
+      "focus": "sky900",
+      "focusColor": "sky900",
+      "focusedBorderColor": "sky300",
+      "hoverBackground": "zinc800",
+      "hoverForeground": "sky500",
+      "hoverBorderColor": "zinc800",
+      "pressedBackground": "zinc700",
+      "pressedBorderColor": "zinc700",
+      "lightSelectionBackground": "sky800",
+      "lightSelectionForeground": "sky50",
+      "lightSelectionInactiveBackground": "zinc800",
+      "lightSelectionInactiveForeground": "zinc400"
+    },
+    "ActionButton": {
+      "hoverBackground": "zinc600"
+    },
+    "Borders.color": "zinc800",
+    "Button": {
+      "startBackground": "zinc800",
+      "endBackground": "zinc800",
+      "startBorderColor": "zinc600",
+      "endBorderColor": "zinc600",
+      "focusedBorderColor": "sky300",
+      "shadowColor": "#00000000",
+      "default": {
+        "foreground": "zinc100",
+        "startBackground": "sky700",
+        "endBackground": "sky700",
+        "startBorderColor": "sky700",
+        "endBorderColor": "sky700"
+      }
+    },
+    "CheckBox": {
+      "select": "zinc100"
+    },
+    "ComboBox": {
+      "background": "zinc900",
+      "nonEditableBackground": "zinc950",
+      "disabledForeground": "zinc500",
+      "ArrowButton.background": "zinc950",
+      "ArrowButton.nonEditableBackground": "zinc950",
+      "ArrowButton.iconColor": "zinc300",
+      "ArrowButton.disabledIconColor": "zinc600"
+    },
+    "Component": {
+      "borderColor": "zinc600",
+      "disabledBorderColor": "zinc700",
+      "focusColor": "sky700",
+      "focusedBorderColor": "sky300",
+      "infoForeground": "zinc400"
+    },
+    "CompletionPopup": {
+      "Advertiser": {
+        "background": "zinc900",
+        "foreground": "zinc100"
+      },
+      "selectionBackground": "sky900",
+      "matchForeground": "#fcd34d"
+    },
+    "DragAndDrop": {
+      "borderColor": "sky700",
+      "rowBackground": "#22141B",
+      "areaBackground": "zinc800",
+      "areaForeground": "#BABABA"
+    },
+    "EditorTabs": {
+      "background": "zinc900",
+      "underlinedTabBackground": "zinc900",
+      "underlineColor": "sky500",
+      "hoverBackground": "zinc700"
+    },
+    "FileColor": {
+      "Blue": "#31353D",
+      "Green": "#303936",
+      "Orange": "#3B3530",
+      "Rose": "#3B3337",
+      "Violet": "#36353D",
+      "Yellow": "#3B3A34"
+    },
+    "GotItTooltip": {
+      "background": "zinc800",
+      "foreground": "zinc100",
+      "Header.foreground": "zinc50",
+      "codeBackground": "zinc700",
+      "codeBorderColor": "zinc600",
+      "Button.foreground": "zinc100"
+    },
+    "Island": {
+      "borderColor": "zinc900"
+    },
+    "Link": {
+      "activeForeground": "sky400",
+      "hoverForeground": "sky400",
+      "pressedForeground": "sky400",
+      "secondaryForeground": "sky400",
+      "visitedForeground": "sky400"
+    },
+    "List": {
+      "hoverBackground": "zinc800",
+      "Button": {
+        "hoverBackground": "sky700"
+      }
+    },
+    "MainMenu": {
+      "selectionBackground": "zinc700",
+      "selectionForeground": "sky50",
+      "transparentSelectionBackground": "zinc700"
+    },
+    "MainToolbar": {
+      "background": "zinc850",
+      "borderColor": "zinc850",
+      "separatorColor": "zinc700",
+      "Icon.background": "zinc850",
+      "Icon.pressedBackground": "zinc600",
+      "Dropdown.pressedBackground": "zinc600",
+      "Dropdown.transparentHoverBackground": "zinc700"
+    },
+    "MainWindow": {
+      "background": "zinc850"
+    },
+    "MemoryIndicator": {
+      "allocatedBackground": "zinc800",
+      "usedBackground": "zinc700"
+    },
+    "MenuItem": {
+      "acceleratorForeground": "zinc300",
+      "disabledForeground": "zinc500"
+    },
+    "Notification": {
+      "background": "zinc850"
+    },
+    "NotificationsToolwindow": {
+      "newNotification.background": "zinc800",
+      "newNotification.hoverBackground": "sky950"
+    },
+    "Plugins": {
+      "Tab": {
+        "hoverBackground": "sky800",
+        "selectedBackground": "zinc900"
+      },
+      "lightSelectionBackground": "sky800"
+    },
+    "PopupMenu": {
+      "translucentBackground": "zinc900"
+    },
+    "ProgressBar": {
+      "progressColor": "sky600",
+      "indeterminateStartColor": "sky800",
+      "indeterminateEndColor": "sky500",
+      "trackColor": "zinc700"
+    },
+    "RunWidget": {
+      "foreground": "zinc100",
+      "iconColor": "zinc300",
+      "runIconColor": "#4E9D6C",
+      "runningIconColor": "zinc50",
+      "runningBackground": "#386440",
+      "stopBackground": "#943B42",
+      "hoverBackground": "#00000019",
+      "pressedBackground": "#00000028"
+    },
+    "Settings.Spotlight.borderColor": "#fef08a",
+    "Spinner": {
+      "background": "zinc950"
+    },
+    "StatusBar": {
+      "background": "zinc850",
+      "borderColor": "zinc850",
+      "Widget.foreground": "zinc300",
+      "Breadcrumbs.foreground": "zinc300"
+    },
+    "TabbedPane": {
+      "contentAreaColor": "zinc800",
+      "hoverColor": "zinc800",
+      "focusColor": "zinc700",
+      "underlineColor": "sky500",
+      "disabledUnderlineColor": "zinc600"
+    },
+    "Table": {
+      "gridColor": "zinc700",
+      "stripeColor": "zinc800",
+      "hoverBackground": "zinc800"
+    },
+    "TextField": {
+      "background": "zinc950"
+    },
+    "TitlePane": {
+      "background": "zinc850",
+      "Button.hoverBackground": "zinc700"
+    },
+    "ToggleButton": {
+      "onBackground": "sky600",
+      "onForeground": "zinc50",
+      "offBackground": "zinc700",
+      "offForeground": "zinc300",
+      "buttonColor": "zinc100",
+      "borderColor": "zinc600"
+    },
+    "ToolTip": {
+      "background": "zinc800",
+      "foreground": "zinc100",
+      "infoForeground": "zinc400",
+      "borderColor": "zinc700"
+    },
+    "ToolWindow": {
+      "Button.hoverBackground": "zinc600",
+      "Button.selectedBackground": "sky800",
+      "Header.background": "zinc900",
+      "Header.inactiveBackground": "zinc900",
+      "Header.borderColor": "zinc800",
+      "Stripe.background": "zinc850"
+    },
+    "Tree": {
+      "hash": "zinc700"
+    }
+  },
+  "icons": {
+    "ColorPalette": {
+      "Checkbox.Background.Default": "#3F3F46",
+      "Checkbox.Background.Disabled": "#27272A",
+      "Checkbox.Background.Selected": "#0369A1",
+      "Checkbox.Border.Default": "#71717A",
+      "Checkbox.Border.Disabled": "#52525B",
+      "Checkbox.Border.Selected": "#0369A1",
+      "Checkbox.Focus.Wide": "#3F3F46",
+      "Checkbox.Foreground.Disabled": "#52525B",
+      "Checkbox.Foreground.Selected": "#FAFAFA",
+      "Tree.iconColor.Dark": "#71717A"
+    }
+  }
+}
