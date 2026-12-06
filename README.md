@@ -16,7 +16,8 @@ Megasmilax features several popular theme collections, totaling over 100 variati
 - **Mythos**: Themes inspired by Greek mythology like Olympus, Hades, Poseidon, and Nyx.
 - **Noctis**: Sophisticated dark and light themes including Sereno, Obscuro, Azureus, and Lux.
 - **Panda**: The classic Panda Dark theme.
+- **Galewind**: Elegant themes like Dark Sky, Dark Rose, Black Sky, and Black Rose.
 
 ## 📄 License
 
-Copyright © 2026 Klarth Corp. All rights reserved.
+Copyright © 2026-2027 Klarth Corp. All rights reserved.
